@@ -1,0 +1,19 @@
+SupplierID,SupplierName,SupplierRegion,LeadTimeDays,ReliabilityPct
+S01,Supplier 01,China,14,83.5
+S02,Supplier 02,India,14,98.3
+S03,Supplier 03,China,21,94.9
+S04,Supplier 04,China,8,92.9
+S05,Supplier 05,UAE,4,94.9
+S06,Supplier 06,India,14,94.3
+S07,Supplier 07,India,21,92.8
+S08,Supplier 08,India,7,98.7
+S09,Supplier 09,India,14,97.4
+S10,Supplier 10,India,29,93
+S11,Supplier 11,UAE,29,93.8
+S12,Supplier 12,Vietnam,19,82.9
+S13,Supplier 13,China,19,93.4
+S14,Supplier 14,India,12,82.8
+S15,Supplier 15,Vietnam,27,92
+S16,Supplier 16,Vietnam,25,99
+S17,Supplier 17,China,19,91.4
+S18,Supplier 18,UAE,17,90

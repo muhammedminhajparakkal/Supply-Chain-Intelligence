@@ -1,0 +1,61 @@
+ProductID,ProductName,Category,UnitCost,UnitPrice
+P001,Product 001,Home Appliances,281.24,438.59
+P002,Product 002,Accessories,200.87,321.63
+P003,Product 003,Industrial,582.69,774.66
+P004,Product 004,Furniture,259.38,319.48
+P005,Product 005,Electronics,207.44,267.0
+P006,Product 006,Electronics,386.75,534.0
+P007,Product 007,Electronics,111.53,174.48
+P008,Product 008,Accessories,564.5,894.47
+P009,Product 009,Furniture,66.07,78.18
+P010,Product 010,Furniture,691.02,981.28
+P011,Product 011,Electronics,543.99,748.63
+P012,Product 012,Accessories,151.12,194.1
+P013,Product 013,Industrial,18.78,23.22
+P014,Product 014,Electronics,573.59,767.85
+P015,Product 015,Electronics,499.2,810.29
+P016,Product 016,Electronics,514.37,685.09
+P017,Product 017,Home Appliances,543.32,773.6
+P018,Product 018,Office,65.72,99.26
+P019,Product 019,Office,260.55,351.98
+P020,Product 020,Home Appliances,94.37,154.46
+P021,Product 021,Furniture,606.23,989.58
+P022,Product 022,ELECTRONICS,441.96,573.81
+P023,Product 023,Home Appliances,241.67,341.65
+P024,Product 024,Home Appliances,58.54,77.36
+P025,Product 025,Office,228.02,299.59
+P026,Product 026,Industrial,237.75,284.67
+P027,Product 027,Electronics,514.78,754.92
+P028,Product 028,Office,451.73,639.77
+P029,Product 029,Furniture,622.74,749.9
+P030,Product 030,Electronics,338.47,443.72
+P031,Product 031,Furniture,96.92,155.74
+P032,Product 032,Electronics,503.57,650.91
+P033,Product 033,Electronics,536.14,669.16
+P034,Product 034,Accessories,399.47,563.27
+P035,Product 035,Accessories,543.11,892.47
+P036,Product 036,Industrial,353.25,457.02
+P037,Product 037,Home Appliances,373.07,558.08
+P038,Product 038,Electronics,307.87,473.49
+P039,Product 039,FURNITURE,32.41,41.86
+P040,Product 040,Office,88.91,135.34
+P041,Product 041,Electronics,36.53,49.42
+P042,Product 042,Office,450.94,666.12
+P043,Product 043,ELECTRONICS,230.33,340.37
+P044,Product 044,ACCESSORIES,363.37,520.28
+P045,Product 045,Home Appliances,636.68,778.3
+P046,Product 046,Furniture,185.77,292.14
+P047,Product 047,Home Appliances,296.11,394.05
+P048,Product 048,Office,532.55,675.09
+P049,Product 049,Office,171.73,205.93
+P050,Product 050,Electronics,67.73,98.73
+P051,Product 051,Accessories,213.48,319.89
+P052,Product 052,Industrial,125.44,149.0
+P053,Product 053,Accessories,651.84,926.06
+P054,Product 054,Accessories,568.56,731.43
+P055,Product 055,Furniture,448.88,665.79
+P056,Product 056,Accessories,611.95,772.25
+P057,Product 057,Electronics,565.52,850.96
+P058,Product 058,Electronics,142.8,194.46
+P059,Product 059,Electronics,626.4,1014.93
+P060,Product 060,Home Appliances,384.45,478.5
